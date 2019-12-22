@@ -1,6 +1,9 @@
 
 <h3>Xamarin.Forms:</h3>
 
+
+<h4>GetEditedImage</h4>
+
 ```csharp
 public ImageSource Source { get; set; }
 public ICommand ButtonCommand => new Command(async () =>
@@ -10,6 +13,22 @@ public ICommand ButtonCommand => new Command(async () =>
         Source = ImageSource.FromStream(() => new MemoryStream(data));
 });
 ```
+
+<h4>SaveImage</h4>
+
+Before you can use it, you must grant the application permissions for this [instruction](https://github.com/BitooBit/BitooBitImageEditor/wiki/Save-Image)
+
+```csharp
+async void SaveImage(byte[] imageData)
+{
+    bool success = await ImageEditor.Instance.SaveImage(imageData, $"img{DateTime.Now.ToString()}.png");
+}
+```
+
+
+
+
+
 <h3>Initialization</h3>
 BitooBitImageEditor must be initialized on every platform
 <hr/>
