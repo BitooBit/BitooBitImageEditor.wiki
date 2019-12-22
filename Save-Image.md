@@ -1,4 +1,4 @@
-To save images, you must grant permissions to the application according to the instructions for each platform
+To save images, you must grant permissions to the application according to the instructions for each platform:
 
 
 #### Android:
