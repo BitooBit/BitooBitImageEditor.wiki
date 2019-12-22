@@ -1,6 +1,6 @@
 To save images, you must grant permissions to the application according to the instructions for each platform
 
-***
+
 #### Android:
 It is necessary to note the permission "WRITE_EXTERNAL_STORAGE" for this instruction on the [Microsoft website](https://docs.microsoft.com/en-us/xamarin/android/platform/android-manifest)
 
