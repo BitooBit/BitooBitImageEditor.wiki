@@ -1,4 +1,3 @@
-<h3>Save Image</h3>
 To save images, you must grant permissions to the application according to the instructions for each platform
 
 <hr/>
