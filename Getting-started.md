@@ -1,5 +1,5 @@
 
-<h2>Xamarin.Forms:</h2>
+<h3>Xamarin.Forms:</h3>
 
 ```csharp
 public ImageSource Source { get; set; }
@@ -10,7 +10,10 @@ public ICommand ButtonCommand => new Command(async () =>
         Source = ImageSource.FromStream(() => new MemoryStream(data));
 });
 ```
-<h2>Android:</h2>
+<h3>Initialization</h3>
+BitooBitImageEditor must be initialized on every platform
+<hr/>
+<h4>Android:</h4>
 
 ```csharp
 public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompatActivity
@@ -34,4 +37,34 @@ public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompa
     }
      
 }
+```
+
+<hr/>
+<h4>iOS:</h4>
+
+```csharp
+public partial class AppDelegate : global::Xamarin.Forms.Platform.iOS.FormsApplicationDelegate
+    {
+        public override bool FinishedLaunching(UIApplication app, NSDictionary options)
+        {
+            BitooBitImageEditor.IOS.Platform.Init();
+            global::Xamarin.Forms.Forms.Init();
+            LoadApplication(new App());
+
+            return base.FinishedLaunching(app, options);
+        }
+    }
+```
+<hr/>
+<h4>UWP:</h4>
+In Universal Windows Platform applications, the Init method that initializes the BitooBitImageEditor is invoked from the App class:
+
+```csharp
+    BitooBitImageEditor.UWP.Platform.Init(this);
+    Xamarin.Forms.Forms.Init(e);
+
+    if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)
+    {
+	///
+    }
 ```
