@@ -6,7 +6,7 @@ It is necessary to note the permission "WRITE_EXTERNAL_STORAGE" for this instruc
 
 ***
 #### iOS:
-you must add the following lines to the file info.plist
+you need to add the following lines to the file info.plist
 ```xml
 <key>NSPhotoLibraryUsageDescription</key>
 <string>BitooBitImageEditor accesses your photo library</string>
