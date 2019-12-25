@@ -80,7 +80,7 @@ In Universal Windows Platform applications, the Init method that initializes the
 
 ```csharp
     BitooBitImageEditor.UWP.Platform.Init(this);
-    Xamarin.Forms.Forms.Init(e);
+    Xamarin.Forms.Forms.Init(e, BitooBitImageEditor.UWP.Platform.GetExtraAssemblies());
 
     if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)
     {
