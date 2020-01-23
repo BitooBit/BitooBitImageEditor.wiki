@@ -57,6 +57,11 @@ public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompa
      
 }
 ```
+Open the AssemblyInfo.cs file under the Properties folder and add:
+
+```csharp
+[assembly: UsesPermission(Android.Manifest.Permission.Vibrate)]
+```
 
 <hr/>
 <h4>iOS:</h4>
