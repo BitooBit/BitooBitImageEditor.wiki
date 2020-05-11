@@ -54,7 +54,15 @@ public class MainActivity : global::Xamarin.Forms.Platform.Android.FormsAppCompa
         base.OnActivityResult(requestCode, resultCode, intent);
         BitooBitImageEditor.Droid.Platform.OnActivityResult(requestCode, resultCode, intent);
     }
-     
+
+    public override void OnBackPressed()
+    {
+        if (BitooBitImageEditor.ImageEditor.IsOpened)
+            BitooBitImageEditor.Droid.Platform.OnBackPressed();
+        else
+            base.OnBackPressed();
+    }   
+  
 }
 ```
 Open the AssemblyInfo.cs file under the Properties folder and add:
